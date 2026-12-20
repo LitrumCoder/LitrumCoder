@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 312" width="1280" height="312" role="img" aria-label="Shared Root System — 14 Core Technologies across Systems, Web, and AI">
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="310.5" rx="18" fill="#141311" stroke="rgba(247, 245, 240, 0.13)" stroke-width="1.5"/>
+  <g transform="translate(36, 23)">
+    <g transform="scale(0.26)">
+      <path d="M 27.8 24.4 C 24.5 15.2 26.8 6.4 33.8 6.0 C 40.6 5.6 43.4 13.8 37.1 24.1 C 45.2 15.8 54.6 15.6 58.0 21.8 C 61.1 27.6 54.2 33.4 39.2 31.8 C 50.8 33.8 57.8 40.2 54.4 47.2 C 51.2 53.8 42.1 52.6 35.8 38.4 C 39.6 49.4 37.8 57.6 30.8 58.2 C 23.6 58.8 21.2 50.2 27.1 38.8 C 18.6 48.2 10.6 48.6 7.4 42.2 C 4.2 35.8 11.4 30.2 25.1 32.2 C 13.4 30.4 7.6 24.2 10.8 17.6 C 14.0 11.0 22.8 13.2 27.8 24.4 Z M 32.1 27.1 C 35.2 26.8 37.3 29.2 36.8 32.2 C 36.3 35.1 33.5 37.0 30.7 36.5 C 27.9 36.0 26.7 33.3 27.4 30.5 C 28.0 28.2 29.8 27.3 32.1 27.1 Z" fill="#DDA0D0" fill-rule="evenodd" clip-rule="evenodd"/>
+    </g>
+    <text x="24" y="13" class="font-mono" font-size="10.5" letter-spacing="1.6" fill="rgba(243, 240, 232, 0.48)">SHARED ROOT SYSTEM  ·  14 CORE TECHNOLOGIES FEEDING ALL 4 BRANCHES</text>
+  </g>
+  <text x="1244" y="36" text-anchor="end" class="font-mono" font-size="10.5" letter-spacing="1.2" fill="rgba(243, 240, 232, 0.48)">LYTRUM.RU/ME</text>
+  <line x1="36" y1="54" x2="1244" y2="54" stroke="rgba(247, 245, 240, 0.09)" stroke-width="1"/>
+  
+      
+      <text x="36" y="92" class="font-mono" font-size="10.5" letter-spacing="1.4" fill="#8ED1AE">01 / ROOT CLUSTER</text>
+      <text x="36" y="113" class="font-sans" font-size="16.5" font-weight="700" fill="#F3F0E8">Systems &amp; Networking</text>
+      <text x="36" y="130" class="font-sans" font-size="11.5" fill="rgba(243, 240, 232, 0.72)">Low-level transport, Windows services &amp; Linux VPS.</text>
+      
+        <circle cx="41" cy="146" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="150" class="font-mono" font-size="12" fill="#F3F0E8">Rust (Workspace · Edition 2024)</text>
+        <circle cx="41" cy="171" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="175" class="font-mono" font-size="12" fill="#F3F0E8">QUIC / TLS 1.3 · SPAKE2 · BLAKE3</text>
+        <circle cx="41" cy="196" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="200" class="font-mono" font-size="12" fill="#F3F0E8">Windows WFP &amp; WinDivert 2.2</text>
+        <circle cx="41" cy="221" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="225" class="font-mono" font-size="12" fill="#F3F0E8">Win32 API · GSMTC · UI Automation</text>
+        <circle cx="41" cy="246" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="250" class="font-mono" font-size="12" fill="#F3F0E8">Kotlin · Jetpack Compose · UniFFI</text>
+        <circle cx="41" cy="271" r="2.2" fill="#8ED1AE"/>
+        <text x="52" y="275" class="font-mono" font-size="12" fill="#F3F0E8">Linux · Docker · Caddy TLS</text>
+
+      <line x1="432" y1="78" x2="432" y2="284" stroke="rgba(247, 245, 240, 0.09)" stroke-width="1"/>
+      <text x="444" y="92" class="font-mono" font-size="10.5" letter-spacing="1.4" fill="#DDA0D0">02 / ROOT CLUSTER</text>
+      <text x="444" y="113" class="font-sans" font-size="16.5" font-weight="700" fill="#F3F0E8">Web &amp; Product Engineering</text>
+      <text x="444" y="130" class="font-sans" font-size="11.5" fill="rgba(243, 240, 232, 0.72)">Fast editorial interfaces, SSR &amp; zero-dep modules.</text>
+      
+        <circle cx="449" cy="146" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="150" class="font-mono" font-size="12" fill="#F3F0E8">Next.js 15 (App Router) · React 19</text>
+        <circle cx="449" cy="171" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="175" class="font-mono" font-size="12" fill="#F3F0E8">TypeScript · Strict Zod Schemas</text>
+        <circle cx="449" cy="196" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="200" class="font-mono" font-size="12" fill="#F3F0E8">Tauri v2 · Svelte 5 · Vite 8</text>
+        <circle cx="449" cy="221" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="225" class="font-mono" font-size="12" fill="#F3F0E8">Prisma ORM · SQLite</text>
+        <circle cx="449" cy="246" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="250" class="font-mono" font-size="12" fill="#F3F0E8">Zero-Dep Native Shadow DOM</text>
+        <circle cx="449" cy="271" r="2.2" fill="#DDA0D0"/>
+        <text x="460" y="275" class="font-mono" font-size="12" fill="#F3F0E8">Playwright Production E2E</text>
+
+      <line x1="840" y1="78" x2="840" y2="284" stroke="rgba(247, 245, 240, 0.09)" stroke-width="1"/>
+      <text x="852" y="92" class="font-mono" font-size="10.5" letter-spacing="1.4" fill="#E4C98E">03 / ROOT CLUSTER</text>
+      <text x="852" y="113" class="font-sans" font-size="16.5" font-weight="700" fill="#F3F0E8">AI, Logic &amp; Graphics</text>
+      <text x="852" y="130" class="font-sans" font-size="11.5" fill="rgba(243, 240, 232, 0.72)">Grounded knowledge graphs, budget guards &amp; 3D.</text>
+      
+        <circle cx="857" cy="146" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="150" class="font-mono" font-size="12" fill="#F3F0E8">Python 3.12 · Local Ollama</text>
+        <circle cx="857" cy="171" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="175" class="font-mono" font-size="12" fill="#F3F0E8">Knowledge Graphs · R1–R3 Logic</text>
+        <circle cx="857" cy="196" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="200" class="font-mono" font-size="12" fill="#F3F0E8">MCP Servers · Investigator Agents</text>
+        <circle cx="857" cy="221" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="225" class="font-mono" font-size="12" fill="#F3F0E8">Hybrid BM25 + bge-m3 Embeddings</text>
+        <circle cx="857" cy="246" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="250" class="font-mono" font-size="12" fill="#F3F0E8">Bayesian Scoring &amp; Budget Guards</text>
+        <circle cx="857" cy="271" r="2.2" fill="#E4C98E"/>
+        <text x="868" y="275" class="font-mono" font-size="12" fill="#F3F0E8">Three.js · HTML5 Canvas · WebAudio</text>
+</svg>
